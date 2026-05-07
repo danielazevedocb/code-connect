@@ -1,0 +1,31 @@
+{
+  "name": "code-connect-workspace",
+  "private": true,
+  "packageManager": "pnpm@10.0.0",
+  "scripts": {
+    "dev": "pnpm dev:web",
+    "build": "pnpm -r build",
+    "lint": "pnpm -r lint",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm -r test",
+    "dev:web": "pnpm -C apps/web dev",
+    "build:web": "pnpm -C apps/web build",
+    "start:web": "pnpm -C apps/web start",
+    "lint:web": "pnpm -C apps/web lint",
+    "dev:api": "pnpm -C apps/api start:dev",
+    "build:api": "pnpm -C apps/api build",
+    "start:api": "pnpm -C apps/api start",
+    "lint:api": "pnpm -C apps/api lint",
+    "test:api": "pnpm -C apps/api test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "@nestjs/core",
+      "sharp",
+      "unrs-resolver"
+    ]
+  }
+}
